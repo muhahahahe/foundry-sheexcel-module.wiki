@@ -1,4 +1,3 @@
-# References
 Creating references is simple, after your sheet loaded follow these steps:
 
 1. Open the references sidebar.
