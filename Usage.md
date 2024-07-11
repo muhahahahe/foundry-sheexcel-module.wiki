@@ -1,4 +1,3 @@
-# Usage
 1. Create or open a Character Sheet.
 2. Open the Sheet Configuration and select Sheexcel for "This Sheet".
 
