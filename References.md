@@ -7,7 +7,7 @@ Creating references is simple, after your sheet loaded follow these steps:
 
 2. Click the `Add Reference` button in the bottom of the sidebar
 
-![image](https://github.com/muhahahahe/foundry-sheexcel-module/assets/3751847/0fe7a33a-8ae2-4038-b334-48a61606110f)
+![image](https://github.com/muhahahahe/foundry-sheexcel-module/assets/3751847/88e314ea-47fa-4eeb-b4cd-d010b000ea08)
 
 3. Add your desired references
 
