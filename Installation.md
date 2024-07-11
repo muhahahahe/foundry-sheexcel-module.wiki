@@ -1,5 +1,3 @@
-# Installation
-
 1. Open your Foundry VTT Setup page and navigate to the "Add-On Modules" section.
 2. Click on "Install Module" and use either following:
     1. Search for `sheexcel` and install it from the list.
