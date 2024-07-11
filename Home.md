@@ -3,5 +3,5 @@
 - [Installation](/muhahahahe/foundry-sheexcel-module/wiki/Installation)
 - [Usage](/muhahahahe/foundry-sheexcel-module/wiki/Usage)
 - [References](/muhahahahe/foundry-sheexcel-module/wiki/References)
-- [Reference Usage](/muhahahahe/foundry-sheexcel-module/wiki/Reference_Usage)
+- [Reference Usage](/muhahahahe/foundry-sheexcel-module/wiki/Reference-Usage)
 - [Examples](/muhahahahe/foundry-sheexcel-module/wiki/Examples)
