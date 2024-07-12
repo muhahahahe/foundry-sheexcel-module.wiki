@@ -2,7 +2,7 @@
 All references for the Actor are stored in its main resources and can be used within other actor sheets or carried items with the reference:
 `@sheexcel.ReferenceKeyword`
 ### For Macros
-There are two options you already have the actor object or you want to get the actor with its id.
+There are two options; either you already have the actor object or you want to get the actor with its id.
 
 Option 1:
 on the actors sheet class is a method to get a reference
