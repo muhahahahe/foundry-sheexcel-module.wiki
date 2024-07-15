@@ -27,8 +27,6 @@ if (!refFormula.value) {
 let refMod = refFormula.actor.sheet.getSheexcelValue("DamageMod");
 
 let totalRoll = refFormula.value.toString() + " + " + refMod;
-console.log(totalRoll);
-
 
 // Parse the roll value and create a Roll object
 let roll = new Roll(totalRoll);
