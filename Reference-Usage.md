@@ -1,5 +1,5 @@
 ### On the Actor
-All references for the Actor are stored in its main resources and can be used within other actor sheets or carried items with the reference:
+All references for the Actor are stored in its main resources and can be used within the actor's sheet or carried items with the reference:
 `@sheexcel.ReferenceKeyword`
 ### For Macros
 There are two options; either you already have the actor object or you want to get the actor with its id.
