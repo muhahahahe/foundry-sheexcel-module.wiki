@@ -9,7 +9,7 @@ The values used in the examples:
 ![image](https://github.com/muhahahahe/foundry-sheexcel-module/assets/3751847/ef78a71e-01e4-43e7-8602-eb8c528d8bfb)
 ![image](https://github.com/muhahahahe/foundry-sheexcel-module/assets/3751847/94c63708-381b-439d-b3e1-994905bffb9e)
 
-values are being applied to the rolles
+values are being applied to the rolls
 
 ![image](https://github.com/muhahahahe/foundry-sheexcel-module/assets/3751847/63adb508-dcd3-47ed-93fc-2ba5702bf458)
 
